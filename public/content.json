@@ -1,0 +1,528 @@
+{
+  "_readme": "Istruzioni: modifica solo i valori tra virgolette. Non toccare i nomi delle chiavi (es: 'it', 'en', 'es', 'title', ecc.). Per andare a capo usa \\n. Per il grassetto usa <strong>testo</strong>. Per il corsivo usa <em>testo</em>.",
+
+  "meta": {
+    "title": {
+      "it": "Eleva Tu Yoga 1:1",
+      "en": "Eleva Tu Yoga 1:1",
+      "es": "Eleva Tu Yoga 1:1"
+    },
+    "author": "Mariateresa Linsalata",
+    "version": "1.0",
+    "last_updated": "2026-04-13"
+  },
+
+  "sections": {
+
+    "filosofia": {
+      "nav": { "it": "Filosofia", "en": "Philosophy", "es": "Filosofía" },
+      "tag": { "it": "Eleva il tuo insegnamento", "en": "Elevate your teaching", "es": "Eleva tu enseñanza" },
+      "title": { "it": "La tua filosofia di insegnamento", "en": "Your teaching philosophy", "es": "Tu filosofía de enseñanza" },
+      "description": {
+        "it": "Prima di costruire una classe, chiediti cosa vuoi davvero trasmettere.",
+        "en": "Before building a class, ask yourself what you truly want to share.",
+        "es": "Antes de construir una clase, pregúntate qué quieres realmente transmitir."
+      },
+      "quote": {
+        "it": "Quello che stiamo cercando con la nostra pratica non è una postura perfetta… ricerchiamo il sentirci in pace, in armonia, pieni.",
+        "en": "What we are truly seeking in our practice is not a perfect pose… we seek to feel at peace, in harmony, whole.",
+        "es": "Lo que realmente buscamos con nuestra práctica no es una postura perfecta… buscamos sentirnos en paz, en armonía, plenos."
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "question": {
+            "it": "Cosa voglio trasmettere fisicamente?",
+            "en": "What do I want to share physically?",
+            "es": "¿Qué quiero compartir físicamente?"
+          },
+          "answer": {
+            "it": "Insegnare a prenderci cura del corpo come un tempio. La forza nelle braccia e nel core permette, con il tempo, di accedere a posizioni di equilibrio e inversione con maggiore sicurezza.\n\nOgni corpo è differente. Ogni giorno è diverso. Ci saranno sempre variazioni e opzioni multiple per garantire un'esperienza unica, sicura e sana.",
+            "en": "Teaching students to care for the body as a temple. Arm and core strength allows, over time, safer access to balancing and inversion postures.\n\nEvery body is different. Every day is different. There will always be variations and multiple options.",
+            "es": "Enseñar a cuidar el cuerpo como un templo. La fuerza en los brazos y el core permite, con el tiempo, acceder con mayor seguridad a posiciones de equilibrio e inversión.\n\nCada cuerpo es diferente. Cada día es distinto."
+          }
+        },
+        {
+          "id": "q2",
+          "question": {
+            "it": "Cosa voglio trasmettere spiritualmente?",
+            "en": "What do I want to share spiritually?",
+            "es": "¿Qué quiero transmitir espiritualmente?"
+          },
+          "answer": {
+            "it": "Dedicarsi del tempo come atto di amor proprio. Lo yoga come ritorno a sé stessi, senza giudizio, con la voglia di divertirsi e imparare ad ascoltarsi.\n\nPortare tutto ciò fuori dal mat: se si pratica con perseveranza, quello che impariamo si rivelerà nella vita quotidiana.",
+            "en": "Dedicating time to oneself as an act of self-love. Yoga as a return to one's true self — without judgment, with the desire to enjoy and learn to listen inward.\n\nCarrying this beyond the mat: with consistent practice, what we learn will reveal itself in daily life.",
+            "es": "Dedicarse tiempo como acto de amor propio. El yoga como retorno a uno mismo, sin juicio, con ganas de disfrutar y aprender a escucharse.\n\nLlevar todo esto fuera del mat: si se pratica con perseverancia, lo que aprendemos se revelará en la vida cotidiana."
+          }
+        },
+        {
+          "id": "q3",
+          "question": {
+            "it": "Cosa non voglio trasmettere?",
+            "en": "What do I NOT want to share?",
+            "es": "¿Qué NO quiero transmitir?"
+          },
+          "answer": {
+            "it": "<strong>No rush.</strong> Non c'è chi avanza e chi va lento. Ognuno fa ciò che sente.\n\nNon voglio spingere nessuno. Ogni studente segue il proprio ritmo e si crea la propria pratica personale.",
+            "en": "<strong>No rush.</strong> There is no 'ahead' or 'behind'. Everyone does what they feel.\n\nI don't want to push anyone. Each student follows their own rhythm.",
+            "es": "<strong>Sin prisa.</strong> No hay quien avanza y quien va lento. Cada uno hace lo que siente.\n\nNo quiero empujar a nadie. Cada alumno sigue su propio ritmo."
+          }
+        },
+        {
+          "id": "q4",
+          "question": {
+            "it": "La pratica come strumento di presenza",
+            "en": "Practice as a tool for presence",
+            "es": "La práctica como herramienta de presencia"
+          },
+          "answer": {
+            "it": "Yoga dinamico, giocoso e a volte challenging — ma con la libertà di fare solo ciò che il corpo è pronto a ricevere.\n\n<em>\"Noi siamo come il cielo. Il resto è il clima.\"</em>",
+            "en": "Dynamic, playful and sometimes challenging yoga — but with the freedom to only do what the body is ready to receive.\n\n<em>\"We are like the sky. Everything else is just weather.\"</em>",
+            "es": "Yoga dinámico, lúdico y a veces desafiante — pero con la libertad de hacer solo lo que el cuerpo está listo para recibir.\n\n<em>\"Somos como el cielo. El resto es solo el clima.\"</em>"
+          }
+        }
+      ],
+      "first_class_box": {
+        "it": "<strong>Tema spirituale:</strong> \"Lascia andare\" — osservare i pensieri, lasciarli passare, tornare al respiro.\n\n<strong>Focus fisico:</strong> Oruga (Ashtanga Namaskar) — forza nelle braccia, core attivo, presenza in ogni movimento.",
+        "en": "<strong>Spiritual theme:</strong> \"Let go\" — observe thoughts, let them pass, return to the breath.\n\n<strong>Physical focus:</strong> Oruga (Ashtanga Namaskar) — arm strength, active core, presence in every movement.",
+        "es": "<strong>Tema espiritual:</strong> \"Dejar ir\" — observar los pensamientos, dejarlos pasar, volver a la respiración.\n\n<strong>Foco físico:</strong> Oruga (Ashtanga Namaskar) — fuerza en los brazos, core activo, presencia en cada movimiento."
+      }
+    },
+
+    "struttura": {
+      "nav": { "it": "Struttura", "en": "Structure", "es": "Estructura" },
+      "tag": { "it": "Struttura", "en": "Structure", "es": "Estructura" },
+      "title": { "it": "Arco di una classe di yoga", "en": "The arc of a yoga class", "es": "El arco de una clase de yoga" },
+      "description": {
+        "it": "Il corpo si prepara e si riscalda in modo graduale, progressivo e sicuro.",
+        "en": "The body warms up gradually, progressively, and safely.",
+        "es": "El cuerpo se prepara y calienta de manera gradual, progresiva y segura."
+      },
+      "rules": [
+        {
+          "id": "r1",
+          "color": "purple",
+          "label": { "it": "Regola 1", "en": "Rule 1", "es": "Regla 1" },
+          "title": { "it": "Dal semplice al complesso", "en": "Simple to complex", "es": "De lo simple a lo complejo" },
+          "text": {
+            "it": "La classe deve essere come una scalera — semplice e progressiva per gli studenti.",
+            "en": "The class should feel like climbing stairs — simple and progressive for students.",
+            "es": "La clase debe sentirse como una escalera — simple y progresiva para los estudiantes."
+          }
+        },
+        {
+          "id": "r2",
+          "color": "teal",
+          "label": { "it": "Regola 2", "en": "Rule 2", "es": "Regla 2" },
+          "title": { "it": "Dal dinamico allo statico", "en": "Dynamic to static", "es": "De lo dinámico a lo estático" },
+          "text": {
+            "it": "Inizia con movimenti sincronizzati al respiro per generare calore e calmare la mente.",
+            "en": "Begin with breath-synchronised movements to generate warmth and calm the mind.",
+            "es": "Comienza con movimientos sincronizados con la respiración para generar calor y calmar la mente."
+          }
+        },
+        {
+          "id": "r3",
+          "color": "coral",
+          "label": { "it": "Regola 3", "en": "Rule 3", "es": "Regla 3" },
+          "title": { "it": "Equilibrio con le controposture", "en": "Balance through counter-poses", "es": "Equilibrio con las contraposturas" },
+          "text": {
+            "it": "Le controposture si aggiungono quando necessario — non solo alla fine della classe.",
+            "en": "Counter-poses can be added when needed throughout the practice — not only at the end.",
+            "es": "Las contraposturas se agregan cuando sean necesarias — no solo al final de la clase."
+          }
+        }
+      ],
+      "timeline": [
+        { "time": "3–4 min", "title": { "it": "Introduzione", "en": "Introduction", "es": "Introducción" }, "text": { "it": "Benvenuto, presentazione. Far sentire gli studenti al sicuro, chiedere di lesioni e consenso agli aggiustamenti.", "en": "Welcome, brief intro. Make students feel safe, ask about injuries and consent for adjustments.", "es": "Bienvenida, presentación. Hacer sentir seguros a los alumnos, preguntar sobre lesiones y consentimiento." } },
+        { "time": "3–4 min", "title": { "it": "Pranayama iniziale", "en": "Opening Pranayama", "es": "Pranayama inicial" }, "text": { "it": "Respirazione consapevole dal naso, lenta e intenzionale.", "en": "Conscious nasal breathing, slow and intentional.", "es": "Respiración consciente por la nariz, pausada e intencional." } },
+        { "time": "5–15 min", "title": { "it": "Warm up", "en": "Warm up", "es": "Calentamiento" }, "text": { "it": "Risveglio articolazioni, movimenti dinamici senza permanenze. Colonna in tutte le direzioni. Spalle, polsi, anche.", "en": "Joint awakening, dynamic movements without holds. Spine in all directions. Shoulders, wrists, hips.", "es": "Despertar articulaciones, movimientos dinámicos sin permanencias. Columna en todas las direcciones." } },
+        { "time": "10 min", "title": { "it": "Saluti al Sole A", "en": "Sun Salutations A", "es": "Saludos al Sol A" }, "text": { "it": "2–3 round. Primo round lento con spiegazione dettagliata, poi fluido per generare calore.", "en": "2–3 rounds. First round slow with detailed explanation, then fluid to generate heat.", "es": "2–3 rondas. Primera ronda lenta con explicación detallada, luego fluida para generar calor." } },
+        { "time": "10 min", "title": { "it": "Saluti al Sole B", "en": "Sun Salutations B", "es": "Saludos al Sol B" }, "text": { "it": "2–3 round. Modificabile per preparare la postura picco.", "en": "2–3 rounds. Can be modified to prepare the peak pose.", "es": "2–3 rondas. Modificable para preparar la postura pico." } },
+        { "time": "variabile", "title": { "it": "Posture in piedi + equilibrio", "en": "Standing + balance postures", "es": "Posturas de pie + equilibrio" }, "text": { "it": "Min. 3 posture sulle due gambe + 1 equilibrio per lato. Progressiva e coerente con la postura picco.", "en": "Min. 3 standing poses on both legs + 1 balance per side. Progressive and coherent with the peak pose.", "es": "Mín. 3 posturas sobre ambas piernas + 1 equilibrio por lado. Progresiva y coherente con la postura pico." } },
+        { "time": "variabile", "title": { "it": "Apertura fianchi + archi", "en": "Hip opening + backbends", "es": "Apertura de cadera + arcos" }, "text": { "it": "Min. 1 apertura delle anche. Min. 1–2 estensioni della colonna — mai a freddo.", "en": "Min. 1 hip opener. Min. 1–2 spinal extensions — never when cold.", "es": "Mín. 1 apertura de cadera. Mín. 1–2 extensiones de columna — nunca en frío." } },
+        { "time": "variabile", "title": { "it": "Cool down", "en": "Cool down", "es": "Enfriamiento" }, "text": { "it": "Torsioni, flessioni in avanti, lavoro sul core.", "en": "Twists, forward folds, core work.", "es": "Torsiones, flexiones hacia adelante, trabajo de core." } },
+        { "time": "5–7 min", "title": { "it": "Savasana", "en": "Savasana", "es": "Savasana" }, "text": { "it": "Integrazione. L'uscita è importante quanto l'entrata — con calma, ci si siede da un lato e si chiude con intenzione.", "en": "Integration. The exit is as important as the entry — calmly, sit to one side and close with intention.", "es": "Integración. La salida es tan importante como la entrada — con calma, siéntate de lado y cierra con intención." } }
+      ],
+      "pose_categories": [
+        {
+          "id": "hip_openers",
+          "label": { "it": "Apertura fianchi", "en": "Hip openers", "es": "Apertura de cadera" },
+          "color": "teal",
+          "poses": ["Lagarto / Utthan Pristhasana", "Anjaneyasana", "Skandasana", "Piccione / Eka Pada Raja Kapotasana", "Agnistambasana", "Gomukhasana", "Baddha Konasana", "Upavista Konasana", "Samakonasana", "Virasana"]
+        },
+        {
+          "id": "backbends",
+          "label": { "it": "Archi / Estensioni colonna", "en": "Backbends / Spinal extensions", "es": "Arcos / Extensiones de columna" },
+          "color": "coral",
+          "poses": ["Natarajasana", "Camatkarasana", "Ustrasana", "Shalabhasana", "Dhanurasana", "Setu Bandha Sarvangasana", "Urdhva Dhanurasana"]
+        },
+        {
+          "id": "cooldown",
+          "label": { "it": "Cool down", "en": "Cool down", "es": "Enfriamiento" },
+          "color": "purple",
+          "poses": ["Torsioni", "Navasana e variazioni", "Flessioni in avanti", "Sarvangasana", "Sirsasana", "Ananda Balasana", "Viparita Karani"]
+        }
+      ]
+    },
+
+    "biomeccanica": {
+      "nav": { "it": "Biomeccanica", "en": "Biomechanics", "es": "Biomecánica" },
+      "tag": { "it": "Biomeccanica", "en": "Biomechanics", "es": "Biomecánica" },
+      "title": { "it": "Comprendere il movimento", "en": "Understanding movement", "es": "Comprender el movimiento" },
+      "description": {
+        "it": "La scienza che studia come muscoli, ossa, articolazioni e tessuti si comportano in relazione alle forze esercitate.",
+        "en": "The science of how muscles, bones, joints and tissues behave in relation to the forces applied.",
+        "es": "La ciencia que estudia cómo músculos, huesos, articulaciones y tejidos se comportan en relación a las fuerzas ejercidas."
+      },
+      "accordion": [
+        {
+          "id": "b1",
+          "title": { "it": "I piedi e la distribuzione del peso", "en": "Feet and weight distribution", "es": "Los pies y la distribución del peso" },
+          "body": {
+            "it": "La posizione dei piedi detta la direzione di ginocchio e anca. <strong>Obiettivo:</strong> distribuire il peso tra i quattro bordi del piede.\n\nLavorare con i piedi alla larghezza delle anche favorisce stabilità, attivazione più equilibrata e maggiore libertà del bacino.\n\nOsserva come camminano i tuoi studenti per adattare gli aggiustamenti.",
+            "en": "The position of the feet determines the direction of the knee and hip. <strong>Goal:</strong> distribute weight across all four corners of the foot.\n\nStanding feet hip-width apart promotes stability and greater freedom of the pelvis.\n\nObserve how students walk to better tailor your adjustments.",
+            "es": "La posición de los pies determina la dirección de la rodilla y la cadera. <strong>Objetivo:</strong> distribuir el peso entre los cuatro bordes del pie.\n\nTrabjar con los pies al ancho de las caderas favorece estabilidad y mayor libertad del bacino."
+          }
+        },
+        {
+          "id": "b2",
+          "title": { "it": "Allineamento del ginocchio", "en": "Knee alignment", "es": "Alineación de la rodilla" },
+          "body": {
+            "it": "Il ginocchio deve essere allineato con il secondo dito del piede. Evitare l'iperestensione — lavorare con una microflessione per far lavorare i muscoli nel sostenere l'articolazione.\n\n<strong>Pratica:</strong> osserva i tuoi studenti in Guerriero II per esercitarti negli aggiustamenti verbali.",
+            "en": "The knee must align with the second toe. Avoid hyperextension — work with a micro-bend to engage the surrounding muscles.\n\n<strong>Practice:</strong> observe students in Warrior II to practise verbal adjustments.",
+            "es": "La rodilla debe estar alineada con el segundo dedo del pie. Evitar la hiperextensión — trabajar con una microflexión.\n\n<strong>Práctica:</strong> observa a tus estudiantes en Guerrero II para practicar ajustes verbales."
+          }
+        },
+        {
+          "id": "b3",
+          "title": { "it": "Bacino neutro e colonna", "en": "Neutral pelvis and spine", "es": "Pelvis neutra y columna" },
+          "body": {
+            "it": "Il bacino in posizione neutra favorisce le curve naturali della colonna:\n— <strong>Lordosi:</strong> vertebre cervicali e lombari (curva verso l'interno)\n— <strong>Cifosi:</strong> vertebre toraciche e sacro (curva verso l'esterno)\n\nInsegna agli studenti la differenza tra antiversione, retroversione e bacino neutro.",
+            "en": "A neutral pelvis supports the spine's natural curves:\n— <strong>Lordosis:</strong> cervical and lumbar vertebrae (inward curve)\n— <strong>Kyphosis:</strong> thoracic vertebrae and sacrum (outward curve)\n\nTeach students the difference between anterior tilt, posterior tilt, and neutral pelvis.",
+            "es": "La pelvis en posición neutra mantiene las curvas naturales de la columna:\n— <strong>Lordosis:</strong> vértebras cervicales y lumbares\n— <strong>Cifosis:</strong> vértebras torácicas y sacro\n\nEnseña a los estudiantes la diferencia entre anteversión, retroversión y pelvis neutra."
+          }
+        },
+        {
+          "id": "b4",
+          "title": { "it": "Torsioni — dove nasce la rotazione", "en": "Twists — where rotation begins", "es": "Torsiones — de dónde nace la rotación" },
+          "body": {
+            "it": "Le rotazioni nascono dal torace. In una torsione evita di forzare la zona lombare — solo visualizza di allungarla o creare spazio.\n\nConcentra la rotazione sulla parte toracica e cervicale.\n\nSe le anche sono coinvolte → movimento più integrato. Anche ferme → torsione isolata sulla colonna.",
+            "en": "Rotation originates in the thorax. In a twist, avoid forcing the lumbar spine — only visualise lengthening it or creating space.\n\nFocus rotation on the thoracic and cervical spine.\n\nHips involved → integrated movement. Hips still → isolated spinal twist.",
+            "es": "Las rotaciones surgen del torso. Evita forzar la zona lumbar — solo visualiza alargarla o crear espacio.\n\nEnfoca la rotación en la parte torácica y cervical.\n\nCaderas involucradas → movimiento integrado. Caderas centradas → torsión aislada."
+          }
+        }
+      ],
+      "note": {
+        "it": "<strong>Nota per l'insegnante:</strong> evita \"tocca i talloni con le mani\" nel mezzo ponte — le proporzioni corporee variano. Usa sempre riferimenti generali come \"piedi paralleli alla larghezza delle anche\".",
+        "en": "<strong>Teacher note:</strong> avoid saying \"touch your heels with your hands\" in bridge pose — body proportions vary. Always use general references like \"feet parallel, hip-width apart\".",
+        "es": "<strong>Nota para el profesor:</strong> evita \"toca los talones con las manos\" en el puente — las proporciones varían. Usa siempre referencias generales como \"pies paralelos al ancho de caderas\"."
+      }
+    },
+
+    "sequenziazione": {
+      "nav": { "it": "Sequenziazione", "en": "Sequencing", "es": "Secuenciación" },
+      "tag": { "it": "Sequenziazione", "en": "Sequencing", "es": "Secuenciación" },
+      "title": { "it": "L'arte di costruire una classe", "en": "The art of building a class", "es": "El arte de construir una clase" },
+      "description": {
+        "it": "Organizzare posture e movimenti in modo progressivo e coerente verso un obiettivo chiaro.",
+        "en": "Organising postures and movements progressively and coherently toward a clear objective.",
+        "es": "Organizar posturas y movimientos de manera progresiva y coherente hacia un objetivo claro."
+      },
+      "key_elements": [
+        { "title": { "it": "Struttura", "en": "Structure", "es": "Estructura" }, "text": { "it": "Dal semplice al complesso, dal dinamico allo statico.", "en": "Simple to complex, dynamic to static.", "es": "De lo simple a lo complejo, de lo dinámico a lo estático." } },
+        { "title": { "it": "Ripetizione", "en": "Repetition", "es": "Repetición" }, "text": { "it": "Ripetere pattern in diversi piani facilita l'integrazione neuromuscolare.", "en": "Repeating patterns across planes supports neuromuscular integration.", "es": "Repetir patrones en distintos planos facilita la integración neuromuscular." } },
+        { "title": { "it": "Decomporre la postura", "en": "Break down the pose", "es": "Descomponer la postura" }, "text": { "it": "Dividi la postura finale in micro-movimenti lungo tutta la sequenza.", "en": "Divide the peak pose into micro-movements throughout the sequence.", "es": "Divide la postura final en micro-movimientos a lo largo de la secuencia." } },
+        { "title": { "it": "Progressione", "en": "Progression", "es": "Progresión" }, "text": { "it": "Sempre dal più semplice al più complesso.", "en": "Always from the easiest to the most challenging.", "es": "Siempre de lo más sencillo a lo más complejo." } }
+      ],
+      "steps": [
+        { "num": "01", "title": { "it": "Scegli la postura", "en": "Choose the pose", "es": "Escoge la postura" }, "text": { "it": "Identifica la postura o famiglia. Comprendi la sua configurazione corporea completa.", "en": "Identify the pose or family. Understand its full body configuration.", "es": "Identifica la postura o familia. Comprende su configuración corporal completa." } },
+        { "num": "02", "title": { "it": "Cosa deve aprirsi?", "en": "What needs to open?", "es": "¿Qué debe abrirse?" }, "text": { "it": "Pensa a posture o movimenti che replichino quell'apertura.", "en": "Think of simpler poses or movements that replicate that opening.", "es": "Piensa en posturas o movimientos que repliquen esa apertura." } },
+        { "num": "03", "title": { "it": "Forza e stabilità", "en": "Strength & stability", "es": "Fuerza y estabilidad" }, "text": { "it": "Individua le zone che richiedono forza e quali posture la creano.", "en": "Identify areas needing strength and which poses build it.", "es": "Detecta qué zonas requieren fuerza y qué posturas la crean." } },
+        { "num": "04", "title": { "it": "Azioni e allineamento", "en": "Actions & alignment", "es": "Acciones y alineación" }, "text": { "it": "Quali movimenti imitano le azioni della postura finale?", "en": "Which movements mimic the actions required by the peak pose?", "es": "¿Qué movimientos imitan las acciones de la postura final?" } },
+        { "num": "05", "title": { "it": "Tensioni e controbilanciamento", "en": "Tensions & counterbalancing", "es": "Tensiones y contrabalanceo" }, "text": { "it": "Identifica variazioni che aiutino a rilassare o distendere le aree di squilibrio.", "en": "Identify variations that help release, stabilise or stretch areas of imbalance.", "es": "Identifica variaciones que ayuden a relajar las áreas de desequilibrio." } }
+      ],
+      "pose_families": [
+        { "family": { "it": "Cadera cerrada", "en": "Closed hip", "es": "Cadera cerrada" }, "peak": "Hanumanasana", "prep": { "it": "Anjaneyasana, Ardha Hanumanasana", "en": "Anjaneyasana, Ardha Hanumanasana", "es": "Anjaneyasana, Ardha Hanumanasana" }, "counter": { "it": "Supta Virasana, Paschimottanasana", "en": "Supta Virasana, Paschimottanasana", "es": "Supta Virasana, Paschimottanasana" } },
+        { "family": { "it": "Equilibrio braccia", "en": "Arm balance", "es": "Equilibrio en brazos" }, "peak": "Bakasana", "prep": { "it": "Malasana, Chaturanga, Navasana", "en": "Malasana, Chaturanga, Navasana", "es": "Malasana, Chaturanga, Navasana" }, "counter": { "it": "Mezzo ponte, Torsioni", "en": "Bridge, Twists", "es": "Medio puente, Torsiones" } },
+        { "family": { "it": "Inversione", "en": "Inversion", "es": "Inversión" }, "peak": "Pincha / Sirsasana", "prep": { "it": "Apertura spalle, Delfino, Navasana", "en": "Shoulder opening, Dolphin, Navasana", "es": "Apertura hombros, Delfín, Navasana" }, "counter": { "it": "Balasana, Torsioni, Mezzo ponte", "en": "Child's pose, Twists, Bridge", "es": "Balasana, Torsiones, Medio puente" } },
+        { "family": { "it": "Torsione", "en": "Twist", "es": "Torsión" }, "peak": "Parivrtta Parsvakonasana", "prep": { "it": "Anjaneyasana, Virabhadrasana I, Parivrtta Malasana", "en": "Anjaneyasana, Warrior I, Parivrtta Malasana", "es": "Anjaneyasana, Virabhadrasana I, Parivrtta Malasana" }, "counter": { "it": "Uttanasana, Adho Mukha, Balasana", "en": "Uttanasana, Adho Mukha, Child's pose", "es": "Uttanasana, Adho Mukha, Balasana" } },
+        { "family": { "it": "Arco", "en": "Backbend", "es": "Arco" }, "peak": "Dhanurasana", "prep": { "it": "Bhujangasana, Salabhasana, Ustrasana, Bailarín", "en": "Bhujangasana, Salabhasana, Ustrasana, Dancer", "es": "Bhujangasana, Salabhasana, Ustrasana, Bailarín" }, "counter": { "it": "Balasana, Apanasana, Paschimottanasana", "en": "Child's pose, Apanasana, Paschimottanasana", "es": "Balasana, Apanasana, Paschimottanasana" } }
+      ]
+    },
+
+    "classi": {
+      "nav": { "it": "Le classi", "en": "The classes", "es": "Las clases" },
+      "tag": { "it": "Le classi", "en": "The classes", "es": "Las clases" },
+      "title": { "it": "Sequenze complete", "en": "Complete sequences", "es": "Secuencias completas" },
+      "description": {
+        "it": "Seleziona una classe per vedere struttura, tema e note.",
+        "en": "Select a class to see structure, theme and notes.",
+        "es": "Selecciona una clase para ver estructura, tema y notas."
+      },
+      "list": [
+        {
+          "id": "c1",
+          "level": { "it": "Intermedia", "en": "Intermediate", "es": "Intermedia" },
+          "peak_pose": "Bakasana",
+          "theme": {
+            "title": { "it": "Presencia Absoluta", "en": "Absolute Presence", "es": "Presencia Absoluta" },
+            "sutra": "Abhyasa e Vairagya — Yoga Sūtra II.12",
+            "quote": {
+              "it": "Bakasana ci insegna la presenza assoluta: fermezza e leggerezza allo stesso tempo.",
+              "en": "Crow pose teaches us absolute presence: holding firmness and lightness at the same time.",
+              "es": "Bakasana nos enseña la presencia absoluta: firmeza y ligereza al mismo tiempo."
+            }
+          },
+          "phases": [
+            { "time": "3–4 min", "title": { "it": "Introduzione + Respiro", "en": "Introduction + Breathing", "es": "Introducción + Respiración" }, "text": { "it": "Saltelli, rotazioni braccia. Sukhasana. Mula e Uddiyana Bandha. 90-90 gambe x4R.", "en": "Small jumps, arm rotations. Sukhasana. Bandha activation. 90-90 x4 breaths.", "es": "Saltitos, rotaciones brazos. Sukhasana. Bandhas. 90-90 x4R." } },
+            { "time": "15 min", "title": { "it": "Warm up", "en": "Warm up", "es": "Calentamiento" }, "text": { "it": "Thread the Needle, Gatto-Mucca, protrazioni scapolari. Simulazione Bakasana da sdraiati, Navasana, Malasana.", "en": "Thread the Needle, Cat-Cow, scapular protraction. Bakasana simulation lying, Navasana, Malasana.", "es": "Thread the Needle, Gato-Vaca, protracción escapular. Simulación Bakasana tumbado, Navasana, Malasana." } },
+            { "time": "10 min", "title": { "it": "Saluti al Sole A + B", "en": "Sun Salutations A + B", "es": "Saludos al Sol A + B" }, "text": { "it": "Low Lunge + Lizard. Transizioni verso Bakasana. High Lunge con tallone → Guerriero 3 → Piramide.", "en": "Low Lunge + Lizard. Transitions toward Bakasana. High Lunge with heel → Warrior 3 → Pyramid.", "es": "Low Lunge + Lizard. Transiciones hacia Bakasana. High Lunge con talón → Guerrero 3 → Pirámide." } },
+            { "time": "var.", "title": { "it": "Posture in piedi + Fianchi + Archi", "en": "Standing + Hips + Backbends", "es": "Posturas pie + Caderas + Arcos" }, "text": { "it": "Utthita Hasta Padangustasana A-B-C. Albero → Prasarita. Sfinge → Salabhasana → Cammello.", "en": "Utthita Hasta Padangustasana A-B-C. Tree → Prasarita. Sphinx → Salabhasana → Camel.", "es": "Utthita Hasta Padangustasana A-B-C. Árbol → Prasarita. Esfinge → Salabhasana → Camello." } },
+            { "time": "var.", "title": { "it": "Cool down + Savasana", "en": "Cool down + Savasana", "es": "Enfriamiento + Savasana" }, "text": { "it": "Baddha Konasana C, Paschimottanasana, Jathara Parivartanasana, Viparita Karani.", "en": "Baddha Konasana C, Paschimottanasana, Jathara Parivartanasana, Viparita Karani.", "es": "Baddha Konasana C, Paschimottanasana, Jathara Parivartanasana, Viparita Karani." } }
+          ]
+        },
+        {
+          "id": "c2",
+          "level": { "it": "Principiante", "en": "Beginner", "es": "Principiante" },
+          "peak_pose": "Guerriero II",
+          "theme": {
+            "title": { "it": "Pazienza come presenza attiva", "en": "Patience as active presence", "es": "Paciencia como presencia activa" },
+            "sutra": "Sthira Sukham Āsanam — Yoga Sūtra II.46",
+            "quote": {
+              "it": "La pazienza non è passività, è fiducia nel processo. Stabile quando è difficile, morbido quando sono forte.",
+              "en": "Patience is not passivity — it is trust in the process. Stable when it's hard, soft when I'm strong.",
+              "es": "La paciencia no es pasividad, es confianza en el proceso. Estable cuando es difícil, suave cuando soy fuerte."
+            }
+          },
+          "phases": [
+            { "time": "~5 min", "title": { "it": "Intro + Respiro", "en": "Intro + Breathing", "es": "Intro + Respiración" }, "text": { "it": "Sukhasana, respirazioni profonde, radicamento.", "en": "Sukhasana, deep breathing, grounding.", "es": "Sukhasana, respiraciones profundas, enraizamiento." } },
+            { "time": "var.", "title": { "it": "Sole A + B Round 1", "en": "Sun Sal A + B Round 1", "es": "Sol A + B Ronda 1" }, "text": { "it": "Guerriero II (x3R) → Guerriero invertito → Utthita Parsvakonasana.", "en": "Warrior II (x3) → Reverse Warrior → Utthita Parsvakonasana.", "es": "Guerrero II (x3R) → Guerrero invertido → Utthita Parsvakonasana." } },
+            { "time": "var.", "title": { "it": "Sole B Round 2", "en": "Sun Sal B Round 2", "es": "Sol B Ronda 2" }, "text": { "it": "Guerriero II → Triangolo invertito → Ardha Chandrasana con blocco.", "en": "Warrior II → Revolved Triangle → Ardha Chandrasana with block.", "es": "Guerrero II → Triángulo invertido → Ardha Chandrasana con bloque." } },
+            { "time": "var.", "title": { "it": "Cool down + Savasana", "en": "Cool down + Savasana", "es": "Enfriamiento + Savasana" }, "text": { "it": "Piccione dolce, Gomukhasana, Cammello, Paschimottanasana, Ananda Balasana.", "en": "Gentle Pigeon, Gomukhasana, Camel, Paschimottanasana, Happy Baby.", "es": "Paloma suave, Gomukhasana, Camello, Paschimottanasana, Ananda Balasana." } }
+          ]
+        },
+        {
+          "id": "c3",
+          "level": { "it": "Principiante", "en": "Beginner", "es": "Principiante" },
+          "peak_pose": "Vrkasana",
+          "theme": {
+            "title": { "it": "Crescita e flessibilità", "en": "Growth and flexibility", "es": "Crecimiento y flexibilidad" },
+            "sutra": "",
+            "quote": {
+              "it": "L'albero cresce verso il cielo e si inclina al vento senza rompersi.",
+              "en": "The tree grows toward the sky and bends in the wind without breaking.",
+              "es": "El árbol crece hacia el cielo y se inclina al viento sin romperse."
+            }
+          },
+          "phases": [
+            { "time": "~5 min", "title": { "it": "Intro sdraiati + Sukhasana", "en": "Supine intro + Sukhasana", "es": "Intro tumbados + Sukhasana" }, "text": { "it": "Abbraccia ginocchia, cerchi. Sukhasana + Sankalpa + Om.", "en": "Hug knees, circles. Sukhasana + Sankalpa + Om.", "es": "Abraza rodillas, círculos. Sukhasana + Sankalpa + Om." } },
+            { "time": "var.", "title": { "it": "Sole A + B Round 1 + Albero con tallone", "en": "Sun Sal A + B Round 1 + Tree with heel", "es": "Sol A + B Ronda 1 + Árbol con talón" }, "text": { "it": "Virabhadrasana II → Guerriero invertito → Trikonasana.", "en": "Virabhadrasana II → Reverse Warrior → Trikonasana.", "es": "Virabhadrasana II → Guerrero invertido → Trikonasana." } },
+            { "time": "var.", "title": { "it": "B Round 2 + Albero completo", "en": "B Round 2 + Full Tree", "es": "B Ronda 2 + Árbol completo" }, "text": { "it": "Triangolo invertito → Ardha Chandrasana → Delfino.", "en": "Revolved Triangle → Ardha Chandrasana → Dolphin.", "es": "Triángulo invertido → Ardha Chandrasana → Delfín." } },
+            { "time": "var.", "title": { "it": "Cool down + Savasana", "en": "Cool down + Savasana", "es": "Enfriamiento + Savasana" }, "text": { "it": "Prasarita A, Upavista Konasana, Janu Sirsasana, Ardha Matsyendrasana, Ananda Balasana.", "en": "Prasarita A, Upavista Konasana, Janu Sirsasana, Ardha Matsyendrasana, Happy Baby.", "es": "Prasarita A, Upavista Konasana, Janu Sirsasana, Ardha Matsyendrasana, Ananda Balasana." } }
+          ]
+        },
+        {
+          "id": "c6",
+          "level": { "it": "Formato breve", "en": "Short format", "es": "Formato corto" },
+          "peak_pose": "",
+          "duration": "40 min",
+          "type": "framework",
+          "_note": "Questa è una classe-framework: non una sequenza fissa ma un set di blocchi modulari da combinare liberamente. Ogni blocco offre opzioni intercambiabili.",
+          "theme": {
+            "title": { "it": "Classe corta — framework modulare", "en": "Short class — modular framework", "es": "Clase corta — framework modular" },
+            "sutra": "",
+            "quote": {
+              "it": "Non si torna sempre all'inizio del tappetino. Il flow si costruisce da dove sei.",
+              "en": "You don't always return to the top of the mat. Flow builds from where you are.",
+              "es": "No se vuelve siempre al inicio del mat. El flow se construye desde donde estás."
+            }
+          },
+          "principles": [
+            {
+              "it": "Arrivare ad Adho Mukha il prima possibile — è il punto di partenza del flow, non un traguardo.",
+              "en": "Reach Adho Mukha as early as possible — it's the starting point of the flow, not a destination.",
+              "es": "Llegar a Adho Mukha lo más temprano posible — es el punto de partida del flow, no un destino."
+            },
+            {
+              "it": "Non tornare sempre al tope del mat — costruisci transizioni fluide da dove sei.",
+              "en": "Don't always return to the top of the mat — build fluid transitions from wherever you are.",
+              "es": "No volver siempre al inicio del mat — construye transiciones fluidas desde donde estás."
+            },
+            {
+              "it": "Permanenze di 3–5 respirazioni nelle posture di punta.",
+              "en": "Hold key poses for 3–5 breaths.",
+              "es": "Permanencias de 3–5 respiraciones en las posturas principales."
+            }
+          ],
+          "blocks": [
+            {
+              "id": "b1",
+              "part": "1",
+              "title": { "it": "Warm up + Saluti al Sole A", "en": "Warm up + Sun Salutations A", "es": "Calentamiento + Saludos al Sol A" },
+              "goal": {
+                "it": "Arrivare ad Adho Mukha il prima possibile. Riscaldare spalle, polsi, stabilizzare il core.",
+                "en": "Reach Adho Mukha as early as possible. Warm up shoulders, wrists, stabilise the core.",
+                "es": "Llegar a Adho Mukha lo más temprano posible. Calentar hombros, muñecas, estabilizar el core."
+              },
+              "options": [
+                { "it": "Plank o 4 punti — trasferimento di peso avanti/indietro, sospensione ginocchia", "en": "Plank or table top — weight transfer, knee suspension", "es": "Plank o 4 puntos — transferir peso adelante/atrás, suspender rodillas" },
+                { "it": "Push up oruga / onde dalla plancha", "en": "Oruga push-ups / waves from plank", "es": "Push ups oruga / ondas desde el plank" },
+                { "it": "Polsi: cerchi, apertura dita, pressione", "en": "Wrists: circles, finger spread, pressure", "es": "Muñecas: círculos, abrir dedos, presión" }
+              ]
+            },
+            {
+              "id": "b2",
+              "part": "2",
+              "title": { "it": "Apertura fianchi + Core/Braccia da Adho Mukha", "en": "Hip opening + Core/Arms from Adho Mukha", "es": "Apertura caderas + Core/Brazos desde Adho Mukha" },
+              "goal": {
+                "it": "Da Adho Mukha, scaldare e aprire le anche. Aggiungere lavoro di core o braccia secondo l'obiettivo del giorno.",
+                "en": "From Adho Mukha, warm and open the hips. Add core or arm work depending on the day's goal.",
+                "es": "Desde Adho Mukha, calentar y abrir las caderas. Agregar trabajo de core o brazos según el objetivo del día."
+              },
+              "options": [
+                { "it": "Cerchi da Adho Mukha o da 4 punti", "en": "Hip circles from Adho Mukha or table top", "es": "Círculos desde Adho Mukha o desde 4 puntos" },
+                { "it": "Piede tra le mani o fuori — movimiento libre da Anjaneyasana", "en": "Foot between or outside hands — free movement from Anjaneyasana", "es": "Pie entre manos o por fuera — movimiento libre desde Anjaneyasana" },
+                { "it": "Skandasana / Malasana", "en": "Skandasana / Malasana", "es": "Skandasana / Malasana" },
+                { "it": "Core: salti, push-up, Navasana, ginocchio al gomito da Perro", "en": "Core: jumps, push-ups, Navasana, knee-to-elbow from Down Dog", "es": "Core: saltos, push-ups, Navasana, rodilla a codo desde el Perro" },
+                { "it": "Tavola di antebraccio", "en": "Forearm plank", "es": "Tabla de antebrazo" }
+              ]
+            },
+            {
+              "id": "b3",
+              "part": "3",
+              "title": { "it": "Sequenza di piedi + Equilibrio + Apertura cadera", "en": "Standing sequence + Balance + Hip opening", "es": "Secuencia de pie + Equilibrio + Apertura cadera" },
+              "goal": {
+                "it": "Una o due sequenze fluide di piedi con postura di equilibrio e almeno una apertura di cadera.",
+                "en": "One or two fluid standing sequences with a balance pose and at least one hip opener.",
+                "es": "Una o dos secuencias fluidas de pie con postura de equilibrio y al menos una apertura de cadera."
+              },
+              "options": [
+                { "it": "Posture sui due piedi + 1 equilibrio + apertura cadera (Prasarita, Skandasana, Malasana, Piccione)", "en": "Two-legged poses + 1 balance + hip opener (Prasarita, Skandasana, Malasana, Pigeon)", "es": "Posturas sobre los dos pies + 1 equilibrio + apertura cadera (Prasarita, Skandasana, Malasana, Paloma)" },
+                { "it": "Padangusthasana / Padahastasana", "en": "Padangusthasana / Padahastasana", "es": "Padangusthasana / Padahastasana" },
+                { "it": "Inversione da Prasarita, standing split o Adho Mukha (opzionale)", "en": "Inversion from Prasarita, standing split or Adho Mukha (optional)", "es": "Inversión desde Prasarita, standing split o Adho Mukha (opcional)" },
+                { "it": "Balance sulle braccia / Silla → Mezzo ponte o Navasana (opzionale)", "en": "Arm balances / Chair → Half bridge or Navasana (optional)", "es": "Balances en brazos / Silla → Medio puente o Navasana (opcional)" },
+                { "it": "Archi: Postura Salvaje, Natarajasana, Mezzo ponte", "en": "Backbends: Wild Thing, Natarajasana, Half bridge", "es": "Arcos: Postura Salvaje, Natarajasana, Medio puente" }
+              ]
+            },
+            {
+              "id": "b4",
+              "part": "4",
+              "title": { "it": "Chiusura — apertura cadera + flessione + torsione + arco", "en": "Closing — hip opening + forward fold + twist + backbend", "es": "Cierre — apertura cadera + flexión + torsión + arco" },
+              "goal": {
+                "it": "Una sequenza a terra fluida e connessa che integra: apertura di cadera (asimmetrica o no), flessione in avanti, torsione e/o arco. Una flessione simmetrica in permanenza. Contropostura a ciò che si è lavorato.",
+                "en": "A fluid, connected floor sequence integrating: hip opening (asymmetric or not), forward fold, twist and/or backbend. One symmetric forward fold with a hold. Counter-pose to what was worked.",
+                "es": "Una secuencia de piso fluida y conectada que integra: apertura de cadera (asimétrica o no), flexión, torsión y/o arco. Una flexión simétrica en permanencia. Contrapostura a lo trabajado."
+              },
+              "example": {
+                "it": "Es: Piccione → Janu Sirsasana → Torsione → Mesa o Mezzo ponte",
+                "en": "E.g.: Pigeon → Janu Sirsasana → Twist → Table or Half bridge",
+                "es": "Ej: Paloma → Janu Sirsasana → Torsión → Mesa o Medio puente"
+              },
+              "options": [
+                { "it": "Piccione / Eka Pada Raja Kapotasana", "en": "Pigeon / Eka Pada Raja Kapotasana", "es": "Paloma / Eka Pada Raja Kapotasana" },
+                { "it": "Janu Sirsasana", "en": "Janu Sirsasana", "es": "Janu Sirsasana" },
+                { "it": "Torsione seduta (Ardha Matsyendrasana o variante)", "en": "Seated twist (Ardha Matsyendrasana or variation)", "es": "Torsión sentada (Ardha Matsyendrasana o variante)" },
+                { "it": "Mesa / Mezzo ponte come arco e contropostura", "en": "Table / Half bridge as backbend and counter-pose", "es": "Mesa / Medio puente como arco y contrapostura" },
+                { "it": "Paschimottanasana o altra flessione simmetrica in permanenza", "en": "Paschimottanasana or another symmetric forward fold with hold", "es": "Paschimottanasana u otra flexión simétrica en permanencia" }
+              ]
+            },
+            {
+              "id": "b5",
+              "part": "5",
+              "title": { "it": "Savasana / Pranayama / Meditazione", "en": "Savasana / Pranayama / Meditation", "es": "Savasana / Pranayama / Meditación" },
+              "goal": {
+                "it": "Chiusura della pratica. In una classe corta, anche solo 3–4 minuti di Savasana sono essenziali. Opzione: pranayama breve + meditazione guidata al posto di Savasana classica.",
+                "en": "Closing the practice. Even in a short class, 3–4 minutes of Savasana are essential. Option: short pranayama + guided meditation instead of classic Savasana.",
+                "es": "Cierre de la práctica. Incluso en una clase corta, 3–4 minutos de Savasana son esenciales. Opción: pranayama breve + meditación guiada en lugar de Savasana clásica."
+              },
+              "options": [
+                { "it": "Savasana classica (min. 3–4 min)", "en": "Classic Savasana (min. 3–4 min)", "es": "Savasana clásica (mín. 3–4 min)" },
+                { "it": "Nadi Shodhana (respirazione a narici alternate) + Savasana breve", "en": "Nadi Shodhana (alternate nostril breathing) + short Savasana", "es": "Nadi Shodhana (respiración alterna) + Savasana breve" },
+                { "it": "Meditazione seduta guidata sul tema della classe", "en": "Seated guided meditation on the class theme", "es": "Meditación sentada guiada sobre el tema de la clase" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    "online": {
+      "nav": { "it": "Yoga online", "en": "Online yoga", "es": "Yoga online" },
+      "tag": { "it": "Yoga online", "en": "Online yoga", "es": "Yoga online" },
+      "title": { "it": "Creare connessione attraverso lo schermo", "en": "Creating connection through the screen", "es": "Crear conexión a través de la pantalla" },
+      "description": {
+        "it": "Una classe online può ricreare la magia della pratica in comunità. Il nostro lavoro è generare un legame che trascenda tempo e spazio.",
+        "en": "An online class can recreate the magic of practising in community. Our work is to generate a bond that transcends time and space.",
+        "es": "Una clase online puede recrear la magia de practicar en comunidad. Nuestro trabajo es generar un vínculo que trascienda el tiempo y el espacio."
+      },
+      "adjustments": [
+        {
+          "title": { "it": "Aggiustamenti visivi", "en": "Visual adjustments", "es": "Ajustes visuales" },
+          "text": { "it": "Pausa la classe, attira l'attenzione degli studenti allo schermo e dimostra la postura mentre la spieghi.", "en": "Pause the class, draw students' attention to the screen, and demonstrate the pose while explaining it.", "es": "Pausa la clase, atrae la atención de los alumnos a la pantalla y demuestra la postura mientras explicas." }
+        },
+        {
+          "title": { "it": "Aggiustamenti verbali", "en": "Verbal adjustments", "es": "Ajustes verbales" },
+          "text": { "it": "Cita il nome dello studente e dagli l'indicazione precisa con le parole.", "en": "Call the student by name and give them a precise verbal cue.", "es": "Menciona el nombre del alumno y dale la indicación precisa con palabras." }
+        }
+      ],
+      "checklist": [
+        { "title": { "it": "Connessione e piattaforma", "en": "Connection and platform", "es": "Conexión y plataforma" }, "body": { "it": "Segnale stabile. <strong>Piano Pro di Zoom</strong>.\nSetup: PC DELL + SoundWings (cuffie wireless) + microfono esterno.", "en": "Stable signal. <strong>Zoom Pro plan</strong>.\nSetup: DELL PC + SoundWings wireless headphones + external microphone.", "es": "Señal estable. <strong>Plan Pro de Zoom</strong>.\nSetup: PC DELL + SoundWings + micrófono externo." } },
+        { "title": { "it": "Audio e musica", "en": "Audio and music", "es": "Audio y música" }, "body": { "it": "Su Zoom la musica non si sente. Chiedi agli studenti di metterla nel proprio spazio di pratica. Condividi playlist comuni.", "en": "On Zoom, background music is not transmitted. Ask students to play their own music in their practice space.", "es": "En Zoom la música no se oye. Pide a los alumnos que la pongan en su espacio. Comparte playlists comunes." } },
+        { "title": { "it": "Setup telecamera", "en": "Camera setup", "es": "Setup cámara" }, "body": { "it": "Inquadra tutto il corpo: dai piedi alla punta delle dita con le braccia alzate sopra la testa.", "en": "Frame your full body: from feet to fingertips with arms raised overhead.", "es": "Encuadra todo el cuerpo: desde los pies hasta la punta de los dedos con los brazos arriba." } },
+        { "title": { "it": "Metodo di insegnamento", "en": "Teaching method", "es": "Método de enseñanza" }, "body": { "it": "<strong>All'inizio:</strong> dimostra le posture mentre gli studenti si familiarizzano con il tuo linguaggio.\n<strong>Con il progredire:</strong> guida solo con la voce per osservare meglio attraverso lo schermo.", "en": "<strong>At the start:</strong> demonstrate postures while students learn your language.\n<strong>As the class progresses:</strong> guide with voice only to observe students more carefully.", "es": "<strong>Al inicio:</strong> demuestra las posturas.\n<strong>A medida que avanza:</strong> guía solo con la voz para observar mejor." } }
+      ]
+    },
+
+    "feedback": {
+      "nav": { "it": "Feedback", "en": "Feedback", "es": "Feedback" },
+      "tag": { "it": "Feedback", "en": "Feedback", "es": "Feedback" },
+      "title": { "it": "Note per crescere", "en": "Notes for growth", "es": "Notas para crecer" },
+      "description": {
+        "it": "Feedback dalla prima classe e indicazioni metodologiche per le classi di Vinyasa.",
+        "en": "Feedback from the first class and methodological guidelines for Vinyasa teaching.",
+        "es": "Feedback de la primera clase e indicaciones metodológicas para las clases de Vinyasa."
+      },
+      "items": [
+        {
+          "title": { "it": "1. Struttura e gestione del tempo", "en": "1. Structure and time management", "es": "1. Estructura y gestión del tiempo" },
+          "body": {
+            "it": "<strong>Pranayama:</strong> buon inizio di 3 min; obiettivo a lungo termine: 5 min.\n\n<strong>Permanenze:</strong> più brevi in generale. Molte indicazioni = tempo più lungo nella postura = stanchezza.\n\n<em>Esempio: la prima Adho Mukha è durata 1 minuto — troppo per un principiante.</em>",
+            "en": "<strong>Pranayama:</strong> good 3-min start; long-term goal: 5 minutes.\n\n<strong>Holds:</strong> shorter in general. More cues = longer time in pose = fatigue for beginners.\n\n<em>Example: the first Adho Mukha lasted 1 minute — too long.</em>",
+            "es": "<strong>Pranayama:</strong> buen inicio de 3 min; objetivo a largo plazo: 5 min.\n\n<strong>Permanencias:</strong> más cortas en general. Muchas indicaciones = más tiempo = fatiga.\n\n<em>Ejemplo: la primera Adho Mukha duró 1 minuto — demasiado.</em>"
+          }
+        },
+        {
+          "title": { "it": "2. Metodologia e sequenziazione", "en": "2. Methodology and sequencing", "es": "2. Metodología y secuenciación" },
+          "body": {
+            "it": "<strong>Inizia sempre con la gamba destra.</strong>\n\nDopo i push-up, torna ad Adho Mukha per mantenere coerenza strutturale.\n\nBalasana nel warm-up interrompe la generazione di calore — integrala più avanti nella sequenza.\n\nPrima di Savasana aggiungi Viparita Karani per una transizione più fluida.",
+            "en": "<strong>Always start with the right leg.</strong>\n\nReturn to Adho Mukha after push-ups for structural coherence.\n\nBalasana in warm-up interrupts heat generation — add it later in the sequence.\n\nAdd Viparita Karani before Savasana for a smoother transition.",
+            "es": "<strong>Empieza siempre con la pierna derecha.</strong>\n\nVuelve a Adho Mukha después de los push-ups para mantener coherencia.\n\nBalasana en el calentamiento interrumpe la generación de calor — intégrala más adelante.\n\nAgrega Viparita Karani antes de Savasana para una transición más fluida."
+          }
+        },
+        {
+          "title": { "it": "3. Tecnica di istruzione", "en": "3. Instruction technique", "es": "3. Técnica de instrucción" },
+          "body": {
+            "it": "<strong>Ordine:</strong> parte del corpo → azione. Es: \"gamba destra, gran passo indietro\".\n\n<strong>Max 2–3 indicazioni</strong> da 4 punti di appoggio — non sovraccaricare.\n\nRispetta i <strong>momenti di silenzio</strong> — essenziali per l'introspezione.\n\n<strong>Nomenclatura:</strong> evita \"Postura Picco\" con principianti. Usa nome sanscrito + traduzione italiana.",
+            "en": "<strong>Order:</strong> body part → action. E.g.: \"right leg, big step back\".\n\n<strong>Max 2–3 cues</strong> in table top — avoid overload.\n\nRespect <strong>moments of silence</strong> — essential for introspection.\n\n<strong>Vocabulary:</strong> avoid \"peak pose\" with beginners. Use Sanskrit name + translation.",
+            "es": "<strong>Orden:</strong> parte del cuerpo → acción. Ej: \"pierna derecha, gran paso atrás\".\n\n<strong>Máx. 2–3 indicaciones</strong> desde cuatro puntos — no sobrecargar.\n\nRespeta los <strong>momentos de silencio</strong> — esenciales para la introspección.\n\n<strong>Nomenclatura:</strong> evita \"postura pico\" con principiantes. Usa nombre sánscrito + traducción."
+          }
+        },
+        {
+          "title": { "it": "4. Aggiustamenti per principianti e props", "en": "4. Beginner adjustments and props", "es": "4. Ajustes para principiantes y props" },
+          "body": {
+            "it": "Presenta prima le varianti più semplici.\n\nNei push-up, usa <strong>blocchi sotto le spalle</strong> come tope fisico per standardizzare la discesa.\n\nPer posture complesse, fermati e dimostra visivamente.\n\nEvita \"tocca i talloni\" nel ponte — usa \"piedi alla larghezza delle anche\".",
+            "en": "Offer the easiest option first.\n\nIn push-ups, use <strong>blocks under the shoulders</strong> as a physical stop.\n\nFor complex poses, pause and demonstrate visually.\n\nAvoid \"touch your heels\" in bridge — use \"feet hip-width apart\".",
+            "es": "Presenta primero las variantes más sencillas.\n\nEn los push-ups, usa <strong>bloques bajo los hombros</strong> como tope físico.\n\nPara posturas complejas, para la clase y demuestra visualmente.\n\nEvita \"toca los talones\" en el puente — usa \"pies al ancho de caderas\"."
+          }
+        }
+      ],
+      "cue_order_box": {
+        "it": "<strong>Ordine indicazioni Vinyasa:</strong> Respiro → Movimento → Parte del corpo → Direzione\n\nPer posture con allineamento specifico:\n1. Base / Azione\n2. Nome postura\n3. Entrata (max 2 indicazioni)\n\nNella postura: N° respiri + 2–3 cues di allineamento + momenti di silenzio",
+        "en": "<strong>Vinyasa cue order:</strong> Breath → Movement → Body part → Direction\n\nFor poses with specific alignment:\n1. Base / Action\n2. Pose name\n3. Entry (max 2 cues)\n\nIn the pose: breath count + 2–3 alignment cues + moments of silence",
+        "es": "<strong>Orden indicaciones Vinyasa:</strong> Respiración → Movimiento → Parte del cuerpo → Dirección\n\nPara posturas con alineación específica:\n1. Base / Acción\n2. Nombre de la postura\n3. Entrada (máx. 2 indicaciones)\n\nEn la postura: N° respiraciones + 2–3 cues de alineación + momentos de silencio"
+      }
+    }
+
+  }
+}
