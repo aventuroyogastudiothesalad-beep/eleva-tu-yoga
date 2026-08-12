@@ -8,7 +8,7 @@ const VALID_CODES = ['ELEVATU2026']
 const STORAGE_KEY = 'yoga_access_granted'
 
 export function AccessGate({ children }: { children: ReactNode }) {
-  const [granted, setGranted] = useState(() => localStorage.getItem(STORAGE_KEY) === '1')
+  const [granted, setGranted] = useState(() => sessionStorage.getItem(STORAGE_KEY) === '1')
   const [code, setCode] = useState('')
   const [error, setError] = useState(false)
 
@@ -17,7 +17,7 @@ export function AccessGate({ children }: { children: ReactNode }) {
   const submit = (e: FormEvent) => {
     e.preventDefault()
     if (VALID_CODES.includes(code.trim().toUpperCase())) {
-      localStorage.setItem(STORAGE_KEY, '1')
+      sessionStorage.setItem(STORAGE_KEY, '1')
       setGranted(true)
     } else {
       setError(true)
