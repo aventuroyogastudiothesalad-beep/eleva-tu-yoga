@@ -97,7 +97,7 @@ function BlockCard({ block, index, total, onChange, onRemove, onMove }: {
       {/* Remove */}
       <button onClick={onRemove} style={{ position: 'absolute', top: -8, right: -8, width: 22, height: 22, background: '#fff', border: '1px solid var(--border)', borderRadius: '50%', fontSize: 12, color: 'var(--subtle)', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 1px 4px rgba(0,0,0,.08)' }}>×</button>
 
-      <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10, marginBottom: '.75rem' }}>
+      <div className="builder-block-top" style={{ display: 'flex', alignItems: 'flex-start', gap: 10, marginBottom: '.75rem' }}>
         {/* Drag / move */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 2, paddingTop: 2 }}>
           <button onClick={() => onMove('up')} disabled={index === 0} style={{ background: 'none', border: 'none', color: index === 0 ? 'var(--border)' : 'var(--subtle)', cursor: index === 0 ? 'default' : 'pointer', lineHeight: 1, fontSize: 10 }}>▲</button>
@@ -186,6 +186,7 @@ export function BuilderPage() {
   })
 
   const [saveName, setSaveName] = useState('')
+  const [sidebarOpen, setSidebarOpen] = useState(false)
 
   // Auto-save
   useEffect(() => {
@@ -264,14 +265,20 @@ export function BuilderPage() {
   return (
     <div style={{ display: 'flex', minHeight: '100vh', background: 'var(--stone)' }}>
 
+      {/* ── Sidebar overlay (mobile) ────────────────────────────────────── */}
+      <div className={`builder-overlay${sidebarOpen ? ' open' : ''}`} onClick={() => setSidebarOpen(false)} />
+
       {/* ── Sidebar ─────────────────────────────────────────────────────── */}
-      <aside style={{ width: 260, minWidth: 260, background: '#fff', borderRight: '1px solid var(--border)', display: 'flex', flexDirection: 'column', position: 'sticky', top: 0, height: '100vh', overflowY: 'auto' }}>
+      <aside className={`builder-sidebar${sidebarOpen ? ' open' : ''}`} style={{ width: 260, minWidth: 260, background: '#fff', borderRight: '1px solid var(--border)', display: 'flex', flexDirection: 'column', position: 'sticky', top: 0, height: '100vh', overflowY: 'auto' }}>
 
         {/* Head */}
         <div style={{ padding: '1.25rem', borderBottom: '1px solid var(--border)' }}>
-          <button onClick={() => navigate('/')} style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 11, color: 'var(--muted)', background: 'none', border: 'none', cursor: 'pointer', marginBottom: '1rem', fontFamily: 'var(--font-sans)' }}>
-            {backLabel}
-          </button>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem' }}>
+            <button onClick={() => navigate('/')} style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 11, color: 'var(--muted)', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-sans)' }}>
+              {backLabel}
+            </button>
+            <button className="builder-close" onClick={() => setSidebarOpen(false)} style={{ width: 26, height: 26, borderRadius: '50%', border: '1px solid var(--border)', background: '#fff', color: 'var(--muted)', fontSize: 14, alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}>×</button>
+          </div>
           <div style={{ fontSize: 10, letterSpacing: '.2em', color: 'var(--subtle)', textTransform: 'uppercase', fontWeight: 500 }}>e l e v a &nbsp; t u</div>
           <div className="serif" style={{ fontSize: 18, marginTop: 2 }}>Sequence Builder</div>
         </div>
@@ -371,13 +378,16 @@ export function BuilderPage() {
       </aside>
 
       {/* ── Main ────────────────────────────────────────────────────────── */}
-      <main style={{ flex: 1, padding: '2rem 2.5rem', overflowY: 'auto' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem', paddingBottom: '1.25rem', borderBottom: '1px solid var(--border)' }}>
-          <div>
-            <div className="tag">{lang === 'it' ? 'Costruttore di sequenze' : lang === 'en' ? 'Sequence builder' : 'Constructor de secuencias'}</div>
-            <h1 className="serif" style={{ fontSize: 24, fontWeight: 400 }}>
-              {meta.target || (lang === 'it' ? 'Nuova sessione' : lang === 'en' ? 'New session' : 'Nueva sesión')}
-            </h1>
+      <main className="builder-main" style={{ flex: 1, padding: '2rem 2.5rem', overflowY: 'auto', minWidth: 0 }}>
+        <div className="builder-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem', paddingBottom: '1.25rem', borderBottom: '1px solid var(--border)', gap: 10, flexWrap: 'wrap' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, minWidth: 0 }}>
+            <button className="builder-toggle" onClick={() => setSidebarOpen(true)} style={{ width: 32, height: 32, flexShrink: 0, borderRadius: 8, border: '1px solid var(--border)', background: '#fff', color: 'var(--muted)', fontSize: 15, alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}>☰</button>
+            <div style={{ minWidth: 0 }}>
+              <div className="tag">{lang === 'it' ? 'Costruttore di sequenze' : lang === 'en' ? 'Sequence builder' : 'Constructor de secuencias'}</div>
+              <h1 className="serif" style={{ fontSize: 24, fontWeight: 400 }}>
+                {meta.target || (lang === 'it' ? 'Nuova sessione' : lang === 'en' ? 'New session' : 'Nueva sesión')}
+              </h1>
+            </div>
           </div>
           <div style={{ display: 'flex', gap: 8 }}>
             <button onClick={() => window.print()} style={{ padding: '8px 14px', background: '#fff', color: 'var(--muted)', border: '1px solid var(--border)', borderRadius: 8, fontSize: 11, fontWeight: 600, cursor: 'pointer' }}>

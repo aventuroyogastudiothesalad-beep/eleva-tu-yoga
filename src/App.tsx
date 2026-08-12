@@ -1,5 +1,6 @@
 import { HashRouter, Routes, Route, Navigate } from 'react-router-dom'
 import { Sidebar } from './components/Sidebar'
+import { AccessGate } from './components/AccessGate'
 import {
   FilosofiaPage, StrutturaPage, BiomeccanicaPage,
   SequenziazioneePage, ClassiPage, OnlinePage, FeedbackPage,
@@ -39,11 +40,13 @@ function GuideLayout() {
 
 export default function App() {
   return (
-    <HashRouter>
-      <Routes>
-        <Route path="/builder" element={<BuilderPage />} />
-        <Route path="/*" element={<GuideLayout />} />
-      </Routes>
-    </HashRouter>
+    <AccessGate>
+      <HashRouter>
+        <Routes>
+          <Route path="/builder" element={<BuilderPage />} />
+          <Route path="/*" element={<GuideLayout />} />
+        </Routes>
+      </HashRouter>
+    </AccessGate>
   )
 }
