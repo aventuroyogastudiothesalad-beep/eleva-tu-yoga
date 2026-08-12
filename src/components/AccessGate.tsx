@@ -27,7 +27,8 @@ export function AccessGate({ children }: { children: ReactNode }) {
   return (
     <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'var(--stone)', padding: '1.5rem' }}>
       <form onSubmit={submit} style={{ background: '#fff', border: '1px solid var(--border)', borderRadius: 16, padding: '2.25rem 2rem', maxWidth: 360, width: '100%', textAlign: 'center', boxShadow: '0 4px 24px rgba(0,0,0,.06)' }}>
-        <div style={{ fontSize: 10, letterSpacing: '.2em', color: 'var(--subtle)', textTransform: 'uppercase', fontWeight: 500, marginBottom: 8 }}>e l e v a &nbsp; t u</div>
+        <div style={{ fontSize: 10, letterSpacing: '.2em', color: 'var(--subtle)', textTransform: 'uppercase', fontWeight: 500 }}>e l e v a &nbsp; t u</div>
+        <div className="serif" style={{ fontSize: 20, color: 'var(--text)', marginTop: 2, marginBottom: 16 }}>Yoga 1:1</div>
         <h1 className="serif" style={{ fontSize: 22, marginBottom: 10 }}>Contenuto riservato</h1>
         <p style={{ fontSize: 13, color: 'var(--muted)', marginBottom: '1.5rem', lineHeight: 1.6 }}>
           Inserisci il codice di accesso ricevuto dopo l'acquisto.
@@ -49,9 +50,13 @@ export function AccessGate({ children }: { children: ReactNode }) {
           Sblocca
         </button>
         <p style={{ fontSize: 11, color: 'var(--subtle)', marginTop: '1.5rem', lineHeight: 1.6 }}>
-          Non hai ancora acquistato l'accesso? Scrivi a{' '}
+          Non hai ancora acquistato l'accesso? Scrivimi via email a{' '}
           <a href="mailto:aventuroyogastudio.thesalad@gmail.com" style={{ color: 'var(--purple-600)', textDecoration: 'underline' }}>
             aventuroyogastudio.thesalad@gmail.com
+          </a>{' '}
+          o su Instagram{' '}
+          <a href="https://instagram.com/eleva_yoga" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--purple-600)', textDecoration: 'underline' }}>
+            @eleva_yoga
           </a>
         </p>
       </form>
