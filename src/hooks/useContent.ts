@@ -15,7 +15,7 @@ export function useContent() {
 
   useEffect(() => {
     if (_cache) return
-    fetch('/content.json')
+    fetch(`${import.meta.env.BASE_URL}content.json`)
       .then(r => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`)
         return r.json()
