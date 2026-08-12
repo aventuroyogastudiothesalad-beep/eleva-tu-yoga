@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom'
 import { Sidebar } from './components/Sidebar'
 import {
   FilosofiaPage, StrutturaPage, BiomeccanicaPage,
@@ -39,11 +39,11 @@ function GuideLayout() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/builder" element={<BuilderPage />} />
         <Route path="/*" element={<GuideLayout />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   )
 }

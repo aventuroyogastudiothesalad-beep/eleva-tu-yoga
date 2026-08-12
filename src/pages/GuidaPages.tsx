@@ -315,7 +315,7 @@ function FrameworkClassCard({ yogaClass }: { yogaClass: YogaClass }) {
 
 export function ClassiPage() {
   const state = useContent()
-  const { t, lang } = useLang()
+  const { lang } = useLang()
   const [activeId, setActiveId] = useState('c1')
 
   if (state.status === 'loading') return <LoadingState />
@@ -324,7 +324,7 @@ export function ClassiPage() {
   const s = state.data.sections.classi
   const active = s.list.find(c => c.id === activeId)!
 
-  const tabLabel = (c: YogaClass, i: number) => {
+  const tabLabel = (_c: YogaClass, i: number) => {
     const num = i + 1
     if (lang === 'it') return `Classe ${num}`
     if (lang === 'en') return `Class ${num}`
