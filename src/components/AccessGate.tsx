@@ -50,11 +50,11 @@ export function AccessGate({ children }: { children: ReactNode }) {
           Unlock
         </button>
         <p style={{ fontSize: 11, color: 'var(--subtle)', marginTop: '1.5rem', lineHeight: 1.6 }}>
-          Haven't purchased access yet? Email me at{' '}
+          Haven't purchased access yet? Email Elena at{' '}
           <a href="mailto:aventuroyogastudio.thesalad@gmail.com" style={{ color: 'var(--purple-600)', textDecoration: 'underline' }}>
             aventuroyogastudio.thesalad@gmail.com
           </a>{' '}
-          or message me on Instagram{' '}
+          or message her on Instagram{' '}
           <a href="https://instagram.com/eleva_yoga" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--purple-600)', textDecoration: 'underline' }}>
             @eleva_yoga
           </a>
